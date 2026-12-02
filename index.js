@@ -60,12 +60,10 @@ functions.http('webhook', async (req, res) => {
 
     const item = encontrados[0];
     return responder(
-      `${item.Medicamento} (${item.Marcas}). ` +
-      `Caixas em estoque: ${item['Estoque de caixas'] ?? 'não informado'}. ` +
-      `Preço por caixa: ${preco(item['Preço da caixa'])}. ` +
-      `Cartelas em estoque: ${item['Estoque de cartela'] ?? 'não informado'}. ` +
-      `Preço por cartela: ${preco(item['Preço cartela'])}.`
-    );
+  `A caixa de ${item.Medicamento} da marca ${item.Marcas} custa ` +
+  `${preco(item['Preço da caixa'])}. A cartela custa ` +
+  `${preco(item['Preço cartela'])}.`
+);
   } catch (erro) {
     console.error('Falha ao ler dados.json', erro.message);
     return responder('O catálogo está indisponível no momento. Tente novamente.');
