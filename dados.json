@@ -1,0 +1,26 @@
+[
+  {
+    "Medicamento": "Paracetamol",
+    "Marcas": "Tylenol",
+    "Estoque de caixas": 10,
+    "Estoque de cartela": 21,
+    "Preço da caixa": 5,
+    "Preço cartela": 1
+  },
+  {
+    "Medicamento": "Dipirona",
+    "Marcas": "Novalgina",
+    "Estoque de caixas": 12,
+    "Estoque de cartela": 22,
+    "Preço da caixa": 6,
+    "Preço cartela": 2
+  },
+  {
+    "Medicamento": "Ibuproveno",
+    "Marcas": "Alivium",
+    "Estoque de caixas": 12,
+    "Estoque de cartela": 23,
+    "Preço da caixa": 7,
+    "Preço cartela": 3
+  }
+]
